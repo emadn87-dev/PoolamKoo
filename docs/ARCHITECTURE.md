@@ -216,7 +216,7 @@ your user-level `gradle.properties`). Other deliberate choices:
   wrapper cannot run (JVM cannot read jars under a non-ASCII path — invoke the cached
   distribution directly), and unit tests must be compiled from an ASCII-path copy because
   the Kotlin compiler mangles classpath jar URLs under such paths (KT-42281 family).
-  `assembleDebug` works in-place. See the build instructions in `README.md`.
+  `assembleDebug` works in-place. See the build prerequisites in `README.md`.
 
 Do not remove these workarounds unless a full online build against official repos is
 verified first.
