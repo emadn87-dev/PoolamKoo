@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="app/src/main/res/drawable-nodpi/logo.png" width="120" alt="لوگوی پولم‌کو؟!" />
+<img src="docs\TP_logo.png" width="250" alt="لوگوی پولم‌کو؟!" />
 
 # پولم‌کو؟! (PoolamKoo)
 
